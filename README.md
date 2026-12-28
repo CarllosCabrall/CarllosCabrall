@@ -100,6 +100,9 @@ Quatro projetos práticos cobrindo o ciclo completo de entrega e operação — 
 | **Run** | [lgtm-observability-lab](https://github.com/CarllosCabrall/lgtm-observability-lab-projeto-Run) | Observabilidade | Público |
 | **Protect** | [backup-guardian](https://github.com/CarllosCabrall/backup-guardian-projeto-Protect) | Backup e proteção de dados | Público |
 
+### AssetWatch — Full stack · Docker · CI/CD · Observabilidade
+[AssetWatch](https://github.com/CarllosCabrall/AssetWatch) monitora vencimentos de certificados TLS, domínios, URLs e licenças antes que virem incidente: React + TypeScript, FastAPI, PostgreSQL, checagens reais TLS/DNS/HTTP, alertas antecipados, Docker Compose, Prometheus/Grafana e runbooks operacionais.
+
 <p align="center">
   <img src="./assets/divider.svg" alt="Divisor decorativo em forma de pipeline com nós conectados" width="100%">
 </p>
