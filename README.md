@@ -91,14 +91,14 @@ Também construo produtos próprios — como o **Nexo**, meu sistema de controle
 Produto próprio para organizar finanças pessoais e de empresa, com foco em experiência de uso e lançamento rápido de entradas e saídas. Em desenvolvimento contínuo.
 
 ### Portfólio DevOps — Build → Ship → Run → Protect
-Quatro projetos práticos cobrindo o ciclo completo de entrega e operação. Publicação no GitHub em breve.
+Quatro projetos práticos cobrindo o ciclo completo de entrega e operação — código, testes e documentação públicos no GitHub.
 
 | Etapa | Projeto | Foco | Status |
 | :--- | :--- | :--- | :--- |
-| **Build** | `pulse-api-cicd` | CI/CD de API | Em breve |
-| **Ship** | `pulse-api-helm-chart` | Empacotamento e deploy com Helm | Em breve |
-| **Run** | `lgtm-observability-lab` | Observabilidade | Em breve |
-| **Protect** | `backup-guardian` | Backup e proteção de dados | Em breve |
+| **Build** | [pulse-api-cicd](https://github.com/CarllosCabrall/pulse-api-cicd-projeto-Build) | CI/CD de API | Público |
+| **Ship** | [pulse-api-helm-chart](https://github.com/CarllosCabrall/pulse-api-helm-chart-projeto) | Empacotamento e deploy com Helm | Público |
+| **Run** | [lgtm-observability-lab](https://github.com/CarllosCabrall/lgtm-observability-lab-projeto-Run) | Observabilidade | Público |
+| **Protect** | [backup-guardian](https://github.com/CarllosCabrall/backup-guardian-projeto-Protect) | Backup e proteção de dados | Público |
 
 <p align="center">
   <img src="./assets/divider.svg" alt="Divisor decorativo em forma de pipeline com nós conectados" width="100%">
