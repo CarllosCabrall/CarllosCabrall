@@ -104,13 +104,6 @@ Quatro projetos práticos cobrindo o ciclo completo de entrega e operação. Pub
   <img src="./assets/divider.svg" alt="Divisor decorativo em forma de pipeline com nós conectados" width="100%">
 </p>
 
-## GitHub em números
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=CarllosCabrall&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=58A6FF&amp;icon_color=3FB950&amp;text_color=C9D1D9" alt="Estatísticas do GitHub de CarllosCabrall">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CarllosCabrall&amp;layout=compact&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=58A6FF&amp;text_color=C9D1D9" alt="Linguagens mais usadas no GitHub de CarllosCabrall">
-</p>
-
 ## Contato
 
 - **Email:** [kaduccabrall@gmail.com](mailto:kaduccabrall@gmail.com)
