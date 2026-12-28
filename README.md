@@ -1,4 +1,14 @@
+<p align="center">
+  <img src="./assets/banner.svg" alt="Carlos Eduardo Borges Cabral — Cloud Service Analyst · Linux · DevOps" width="100%">
+</p>
+
 <h1 align="center">Carlos Eduardo Borges Cabral</h1>
+
+<p align="center">
+  <a href="https://github.com/CarllosCabrall">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=2600&amp;pause=900&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Cloud+Service+Analyst;Linux+em+n%C3%ADvel+pleno;DevOps%3A+Build+%E2%86%92+Ship+%E2%86%92+Run+%E2%86%92+Protect;TOTVS+Protheus+e+Fluig;Ambientes+cloud+est%C3%A1veis+e+seguros" alt="Cloud Service Analyst · Linux em nível pleno · DevOps · TOTVS Protheus e Fluig">
+  </a>
+</p>
 
 <p align="center">
   <strong>Cloud Service Analyst · Linux · DevOps</strong><br>
@@ -96,6 +106,29 @@ Quatro projetos práticos cobrindo o ciclo completo de entrega e operação. Pub
 | **Ship** | `pulse-api-helm-chart` | Empacotamento e deploy com Helm |
 | **Run** | `lgtm-observability-lab` | Observabilidade |
 | **Protect** | `backup-guardian` | Backup e proteção de dados |
+
+---
+
+## GitHub em números
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=CarllosCabrall&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=58a6ff&amp;icon_color=3fb950&amp;text_color=c9d1d9" alt="Estatísticas do GitHub de CarllosCabrall">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CarllosCabrall&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=58a6ff&amp;text_color=c9d1d9" alt="Linguagens mais usadas no GitHub de CarllosCabrall">
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=CarllosCabrall&amp;theme=tokyonight&amp;hide_border=true&amp;background=0d1117&amp;ring=58a6ff&amp;fire=3fb950&amp;currStreakLabel=58a6ff" alt="Sequência de contribuições de CarllosCabrall">
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=CarllosCabrall&amp;theme=tokyo-night&amp;bg_color=0d1117&amp;color=c9d1d9&amp;line=58a6ff&amp;point=3fb950&amp;area=true&amp;hide_border=true" alt="Gráfico de atividade de CarllosCabrall" width="100%">
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CarllosCabrall/CarllosCabrall/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CarllosCabrall/CarllosCabrall/output/github-contribution-grid-snake.svg">
+  <img alt="Animação snake das contribuições de CarllosCabrall" src="https://raw.githubusercontent.com/CarllosCabrall/CarllosCabrall/output/github-contribution-grid-snake.svg" width="100%">
+</picture>
 
 ---
 
