@@ -124,12 +124,6 @@ Quatro projetos práticos cobrindo o ciclo completo de entrega e operação. Pub
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=CarllosCabrall&amp;theme=tokyo-night&amp;bg_color=0d1117&amp;color=c9d1d9&amp;line=58a6ff&amp;point=3fb950&amp;area=true&amp;hide_border=true" alt="Gráfico de atividade de CarllosCabrall" width="100%">
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CarllosCabrall/CarllosCabrall/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CarllosCabrall/CarllosCabrall/output/github-contribution-grid-snake.svg">
-  <img alt="Animação snake das contribuições de CarllosCabrall" src="https://raw.githubusercontent.com/CarllosCabrall/CarllosCabrall/output/github-contribution-grid-snake.svg" width="100%">
-</picture>
-
 ---
 
 ## Contato
