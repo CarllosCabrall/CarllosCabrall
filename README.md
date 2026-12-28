@@ -101,7 +101,7 @@ Quatro projetos práticos cobrindo o ciclo completo de entrega e operação — 
 | **Protect** | [backup-guardian](https://github.com/CarllosCabrall/backup-guardian-projeto-Protect) | Backup e proteção de dados | Público |
 
 ### AssetWatch — Full stack · Docker · CI/CD · Observabilidade
-[AssetWatch](https://github.com/CarllosCabrall/AssetWatch) monitora vencimentos de certificados TLS, domínios, URLs e licenças antes que virem incidente: React + TypeScript, FastAPI, PostgreSQL, checagens reais TLS/DNS/HTTP, alertas antecipados, Docker Compose, Prometheus/Grafana e runbooks operacionais.
+[AssetWatch](https://github.com/CarllosCabrall/AssetWatch) monitora vencimentos de certificados TLS, domínios, URLs e licenças antes que virem incidente: React + TypeScript, FastAPI, PostgreSQL, checagens reais TLS/DNS/HTTP, alertas antecipados, Docker Compose, Prometheus/Grafana e runbooks operacionais. **[Demo ao vivo](https://carlloscabrall.github.io/assetwatch/)** · [Código](https://github.com/CarllosCabrall/AssetWatch)
 
 <p align="center">
   <img src="./assets/divider.svg" alt="Divisor decorativo em forma de pipeline com nós conectados" width="100%">
