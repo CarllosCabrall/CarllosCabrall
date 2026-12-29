@@ -100,10 +100,10 @@ Quatro projetos práticos cobrindo o ciclo completo de entrega e operação — 
 | **Run** | [lgtm-observability-lab](https://github.com/CarllosCabrall/lgtm-observability-lab-projeto-Run) | Observabilidade | Público |
 | **Protect** | [backup-guardian](https://github.com/CarllosCabrall/backup-guardian-projeto-Protect) | Backup e proteção de dados | Público |
 
-### AssetWatch — Full stack · Docker · CI/CD · Observabilidade · Plataforma sênior
+### AssetWatch — Full stack · Docker · CI/CD · Observabilidade · Plataforma
 [AssetWatch](https://github.com/CarllosCabrall/AssetWatch) monitora vencimentos de certificados TLS, domínios, URLs e licenças antes que virem incidente: React + TypeScript, FastAPI, PostgreSQL, checagens reais TLS/DNS/HTTP, alertas antecipados, Docker Compose, Prometheus/Grafana e runbooks operacionais. **[Demo ao vivo](https://carlloscabrall.github.io/assetwatch/)** (estática, dados fictícios) · [Código](https://github.com/CarllosCabrall/AssetWatch)
 
-Evolução sênior de plataforma (código validado e documentado no repo, **sem alegar produção real** — Terraform não aplicado em cloud, nenhum cluster no ar):
+Evolução de plataforma (código validado e documentado no repo, **sem alegar produção real** — Terraform não aplicado em cloud, nenhum cluster no ar):
 
 - **Terraform** (Hetzner): VPS + firewall + cloud-init com hardening
 - **Kubernetes/Helm**: chart completo com HPA, PDB, NetworkPolicies e Job de migrations
@@ -111,6 +111,9 @@ Evolução sênior de plataforma (código validado e documentado no repo, **sem 
 - **SLOs**: 4 SLOs em 30 dias com alertas de burn rate e política de error budget
 - **Supply chain**: SBOM (Syft), assinatura Cosign keyless por digest, Gitleaks, pin de Actions por SHA
 - **Backup/game day**: dump com checksum + retenção, restore guardado e cenários de game day
+
+### Automação de certificado PIMS — Bash · Linux
+[Automação de certificado PIMS](https://github.com/CarllosCabrall/CarllosCabrall.github.io/tree/main/downloads/automacao-certificado-pims) transforma a importação manual de certificado no truststore `cacerts` do PIMS Connector em comando interativo com dry-run, conferência de fingerprint, backup, confirmação explícita, validação e rollback. Validada em ticket real e compartilhada com o time.
 
 <p align="center">
   <img src="./assets/divider.svg" alt="Divisor decorativo em forma de pipeline com nós conectados" width="100%">
